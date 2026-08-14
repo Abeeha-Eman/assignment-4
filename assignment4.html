@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>August 14</title>
+</head>
+<style>
+    * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #e8f5e9;
+}
+
+.calendar {
+    width: 420px;
+    margin: 60px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px #aaa;
+}
+
+h1 {
+    color: #006b3c;
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.days div {
+    background: #006b3c;
+    color: white;
+    padding: 10px 3px;
+    border-radius: 5px;
+}
+
+.days span,
+.days label {
+    padding: 12px 5px;
+    border-radius: 50%;
+}
+
+.days span:hover {
+    background: #d9f2df;
+}
+
+.days label {
+    background: #006b3c;
+    color: white;
+    cursor: pointer;
+    animation: glow 1.5s infinite;
+}
+
+p {
+    color: #006b3c;
+}
+
+#open {
+    display: none;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 70, 40, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+#open:checked + .popup {
+    display: flex;
+}
+
+.box {
+    width: 450px;
+    padding: 40px;
+    text-align: center;
+    background: linear-gradient(#006b3c, #ffffff);
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 0 30px white;
+    animation: show 0.6s;
+}
+
+.box h1 {
+    color: white;
+    font-size: 35px;
+}
+
+.box h2 {
+    font-size: 30px;
+}
+
+.flag {
+    font-size: 70px;
+    animation: move 2s infinite;
+}
+
+.stars {
+    font-size: 25px;
+    margin: 20px;
+}
+
+.box label {
+    background: white;
+    color: #006b3c;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+@keyframes glow {
+    50% {
+        box-shadow: 0 0 15px #006b3c;
+    }
+}
+
+@keyframes show {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes move {
+    50% {
+        transform: translateY(-10px);
+    }
+}
+</style>
+<body>
+
+    <div class="calendar">
+        <h1>August 2026</h1>
+
+        <div class="days">
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span>1</span>
+            <span>2</span>
+
+            <span>3</span>
+            <span>4</span>
+            <span>5</span>
+            <span>6</span>
+            <span>7</span>
+            <span>8</span>
+            <span>9</span>
+
+            <span>10</span>
+            <span>11</span>
+            <span>12</span>
+            <span>13</span>
+
+            <label for="open">14</label>
+
+            <span>15</span>
+            <span>16</span>
+
+            <span>17</span>
+            <span>18</span>
+            <span>19</span>
+            <span>20</span>
+            <span>21</span>
+            <span>22</span>
+            <span>23</span>
+
+            <span>24</span>
+            <span>25</span>
+            <span>26</span>
+            <span>27</span>
+            <span>28</span>
+            <span>29</span>
+            <span>30</span>
+
+            <span>31</span>
+        </div>
+
+    </div>
+
+    <input type="checkbox" id="open">
+
+    <div class="popup">
+        <div class="box">
+            <div class="flag">☪ ★</div>
+            <h1>Happy Independence Day</h1>
+            <h2>14 August</h2>
+            <p>Pakistan Zindabad 🇵🇰</p>
+            <div class="stars">✦ ✧ ✦ ✧ ✦</div>
+
+            <label for="open">Close</label>
+        </div>
+    </div>
+
+</body>
+</html>
